@@ -3,7 +3,7 @@ title : Metody Statystyczne
 ---
 
 <center>
-[![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Standard_Normal_Distribution.png/800px-Standard_Normal_Distribution.png)](https://en.wikipedia.org/wiki/File:Standard_Normal_Distribution.png)
+[![](https://upload.wikimedia.org/wikipedia/commons/7/74/Normal_Distribution_PDF.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)](https://commons.wikimedia.org/wiki/File:Normal_Distribution_PDF.svg)
 </center>
 
 
@@ -120,5 +120,24 @@ Dziękuję!
     c) [Veritasium, problemy 1](https://youtu.be/R13BD8qKeTg?si=wQyXEI_Yrd1VGhzJ)
     d) [Veritasium, problemy 2](https://youtu.be/42QuXLucH3Q?si=Ruep1yX8AQ0pFfDl)
 
+<center>
+**wykład 2**
+</center>
 
+1. Rozkład normalny, jeszcze raz:
+    a) teoria: [nagranie](https://ujchmura-my.sharepoint.com/:v:/g/personal/kacper_topolnicki_uj_edu_pl/cQrlTWj3kPaWQYCxhHY95JjQEgUDfNo_ua_BI5hpFbtmRFluCw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0), [notatki](https://ujchmura-my.sharepoint.com/:b:/g/personal/kacper_topolnicki_uj_edu_pl/cQqYCqFAxieaS5K7i2DXRPX1EgUDv_du87pdbNh5Y6oVSPLuBQ)
+    b) wielowymiarowy rozkład normalny: [nagranie](https://ujchmura-my.sharepoint.com/:v:/g/personal/kacper_topolnicki_uj_edu_pl/cQpk2k-zL21eS4aZpOKiSoEdEgUDgZowmRZQtOzAwi4VZyp9yg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0)
+2. Estymacja punktowa:
+    a) teoria: [nagranie](https://ujchmura-my.sharepoint.com/:v:/g/personal/kacper_topolnicki_uj_edu_pl/cQpcr--BZxOsRJJ8IxGTuPnUEgUD6AyB9hFGxrE1XPs0Dr1Hdg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0) , [notatki](https://ujchmura-my.sharepoint.com/:b:/g/personal/kacper_topolnicki_uj_edu_pl/cQrzg2RBAiK8QqWzp404PhBqEgUD03BKTgu60vUC9xQXSr3wKw)
+    b) praktyczny przykład w Wolfram Language: [nagranie](https://ujchmura-my.sharepoint.com/:v:/g/personal/kacper_topolnicki_uj_edu_pl/cQpwSdQFhefRSopP57_C5mihEgUDEIcNU-7Chs4gPnMS0te7LQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0) , [notebook](https://ujchmura-my.sharepoint.com/:u:/g/personal/kacper_topolnicki_uj_edu_pl/cQrymdSvqe0xQbc0Eu3ksjQwEgUDOYPvTUPMPTqlwsc_Bd_yzg)
+3. Estymacja przedziałowa:
+    a) teoria: [nagranie](https://ujchmura-my.sharepoint.com/:v:/g/personal/kacper_topolnicki_uj_edu_pl/cQqz6OHEk7jETZf_D1OdLpNpEgUDGNZLqeN9mpJpMP7x_b3k5w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0), [notatki](https://ujchmura-my.sharepoint.com/:b:/g/personal/kacper_topolnicki_uj_edu_pl/cQpsd5PR8pkGT6cKw5PyftXwEgUDdwEfFsqDxX5CSD-dGQyI_g)
+    b) praktyczny przykład w Wolfram Language: [nagranie](https://ujchmura-my.sharepoint.com/:v:/g/personal/kacper_topolnicki_uj_edu_pl/cQoJyDGwl034Q7eaBBWaAOVKEgUDF0znNIPQVb5IpgvQTZn0dw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0), [notebook](https://ujchmura-my.sharepoint.com/:u:/g/personal/kacper_topolnicki_uj_edu_pl/cQq2g8kL-wfJQpggA9JwXfwIEgUDG-J0fMyCMtw7AlCxPg7ycg)
+4. Łańcuchy Markova:
+    a) teoria: [nagranie](https://ujchmura-my.sharepoint.com/:v:/g/personal/kacper_topolnicki_uj_edu_pl/cQr8Ft1xVnAJSbO0TPjd-Y19EgUDxAf_Ywj80Cydxtahnl854A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0), [notatki](https://ujchmura-my.sharepoint.com/:b:/g/personal/kacper_topolnicki_uj_edu_pl/cQopExkr49-sTr_2HqYjgLIEEgUDF4GqQOVnATGcGG4vn_iIJw)
+5. Algorytm Metropolisa Hastingsa, estymacja parametrów rozkładu Cauchiego:
+    a) teoria: [nagranie](https://ujchmura-my.sharepoint.com/:v:/g/personal/kacper_topolnicki_uj_edu_pl/cQrzt8LIe8O8RLYLze0fVofxEgUD69Buh6lMSo7ZJWvAL2A43A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0), [notatki](https://ujchmura-my.sharepoint.com/:b:/g/personal/kacper_topolnicki_uj_edu_pl/cQqi-CFDhlgqSInRQNekaxYVEgUDNjQ5Ch3h9ZstaxxTsp9AFA)
+    b) praktyczny przykład w języku Julia: [nagranie](https://ujchmura-my.sharepoint.com/:v:/g/personal/kacper_topolnicki_uj_edu_pl/cQo2tL9dcrTHR7he9DhohdegEgUDLVtaA09c7bSIfBmj7RNmcw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0), [notebook Pluto](https://ujchmura-my.sharepoint.com/:u:/g/personal/kacper_topolnicki_uj_edu_pl/cQpYE6MMU38XQpjRlGL4evDAEgUDa19_GzJpGdwAyH6QbUvdDw)
+6. Ukryte modele Markova, algorytm Viterbiego: TODO
+7. YouTube: TODO
 

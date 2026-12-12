@@ -1,3 +1,3 @@
 <center>
-[![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Standard_Normal_Distribution.png/800px-Standard_Normal_Distribution.png)](https://en.wikipedia.org/wiki/File:Standard_Normal_Distribution.png)
+[![](https://upload.wikimedia.org/wikipedia/commons/7/74/Normal_Distribution_PDF.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)](https://commons.wikimedia.org/wiki/File:Normal_Distribution_PDF.svg)
 </center>

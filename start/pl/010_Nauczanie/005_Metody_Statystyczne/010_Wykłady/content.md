@@ -82,5 +82,4 @@ Dziękuję!
     b) praktyczny przykład w języku Julia: [nagranie](https://ujchmura-my.sharepoint.com/:v:/g/personal/kacper_topolnicki_uj_edu_pl/cQo2tL9dcrTHR7he9DhohdegEgUDLVtaA09c7bSIfBmj7RNmcw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0), [notebook Pluto](https://ujchmura-my.sharepoint.com/:u:/g/personal/kacper_topolnicki_uj_edu_pl/cQpYE6MMU38XQpjRlGL4evDAEgUDa19_GzJpGdwAyH6QbUvdDw)
 6. Ukryte modele Markova, algorytm Viterbiego: 
     a) praktyczny przykład w Wolfram Language: [nagranie](https://ujchmura-my.sharepoint.com/:v:/g/personal/kacper_topolnicki_uj_edu_pl/cQp7Y5LqF_HnQrB2HO9dCGYzEgUDfa2RjXTFFhafjhwrrdYwTQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0), [notebook](https://ujchmura-my.sharepoint.com/:u:/g/personal/kacper_topolnicki_uj_edu_pl/cQo9ygeY7W6tSKHyxJeE7v_xEgUDCN7E75w-7tv8OHho5aO8Hg)
-
 7. YouTube: TODO
